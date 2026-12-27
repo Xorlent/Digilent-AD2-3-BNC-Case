@@ -5,8 +5,6 @@
 ![Photo View](https://github.com/Xorlent/Digilent-AD2-3-BNC-Case/blob/main/AD2_3_BNC-Pic.jpg)
 
 ### Parts Needed
-> [!IMPORTANT]
-> Ensure your filament profile shrinkage modifier has been calibrated to within .25% before printing or you will have fitment issues
 1. Print settings (PETG recommended)
    - .25mm layers
    - 4 top and bottom layers
